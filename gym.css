@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+body {
+    padding-top: 50px; 
+}
+.main-header {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 2%;  /* masafa li ldkhl */
+    background-color: #e9f7f1;
+}
+.main-menu-group {
+    display: flex;
+    align-items: center;
+}
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+.main-nav li {
+    margin: 0 15px;
+}
+.main-nav a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 600;
+}
+.cta-button {
+    text-decoration: none;
+    background-color: #3B82F6;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-left: 15px;
+}
+/* part2 TRAIN HARD*/
+.hero-section {
+    background-color: white; 
+    text-align: center;
+    padding: 25px 0 0; 
+}
+
+.hero-content {
+    font-size: 64px;
+    font-weight: 900;
+}
+.text-black {
+    color: #111;
+}
+.text-blue {
+    color: #3B82F6;
+}
+ /* part3 photo*/
+.committed-section {
+    background-color: #e6e6fa;
+    padding: 0; 
+    display: flex; 
+}
+.committed-section .container {
+    display: flex;
+    align-items: center;
+}
+.committed-image {
+    flex: 3;
+}
+.committed-image img {
+    width: 100%;
+    height: 100%;
+}
+.committed-content {
+    flex: 1;
+    padding: 20px;
+    
+}
+.committed-description {
+    font-size: 20px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+.committed-title{ 
+    line-height: 2;  
+} 
+.feature-card {
+    flex: 1; 
+    padding: 70px;
+    border-right: 2px solid #ccc; 
+}
+.feature-image {
+    flex: 1.2; 
+}
+.feature-image img {
+    width: 100%;
+    height: 100%;
+    
+}  
+/* part4 */
+.primal-tribe-section {
+    background-color: #9381FF;
+    color: #000;
+    text-align: center;
+    padding: 150px 40px;
+}
+.main-heading {
+    font-size: 40px;
+    font-weight: 1000;
+    margin: 10px 0 30px 0;
+}
+.reserve-button {
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-left: 15px;
+}
+
+/*part5 */
+body {
+    font: 15px Arial, sans-serif;
+    margin: 0;
+    background: #f7f7fa;
+    color: #000;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 50px;
+}
+footer section {
+    flex: 1;
+    padding: 0 20px;
+}
+
+h2 {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin: 0 0 15px;
+}
+
+p, footer a {
+    margin: 5px 0;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+.social a { text-decoration: underline; }
+
+.hours ul { list-style: none; padding: 0; margin: 0; }
+
+.hours li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
